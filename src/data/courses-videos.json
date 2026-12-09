@@ -1832,6 +1832,24 @@
               "title": "Arguments",
               "duration": "2:42:57",
               "order": 17
+            },
+            {
+              "videoId": "ab8d7d3da0d64e6d88dbf482b052b945",
+              "title": "Attitude",
+              "duration": "2:23:49",
+              "order": 18
+            },
+            {
+              "videoId": "33d80eb3d93d4ba7b2e768bb5c7e0b90",
+              "title": "Attitude Formation",
+              "duration": "2:28:00",
+              "order": 19
+            },
+            {
+              "videoId": "89eccd3cadc145828e287ebd7a16b3da",
+              "title": "Social identification",
+              "duration": "1:38:44",
+              "order": 20
             }
           ]
         },
@@ -1905,6 +1923,55 @@
               "title": "Genome Sequencing (Biotechnology)",
               "duration": "1:19:00",
               "order": 11
+            },
+            {
+              "videoId": "6ac74d936e234faaa291ffd10c484be8",
+              "title": "Nuclear Technology",
+              "duration": "2:19:04",
+              "order": 12
+            },
+            {
+              "videoId": "524457a7b1f24b54bfa33e50b8923536",
+              "title": "viral disease",
+              "duration": "2:27:58",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "subjectId": "society",
+          "displayName": "Indian Society",
+          "icon": "fas fa-people-group",
+          "videos": [
+            {
+              "videoId": "e497814f6c3a421e9a741cb62e2e2a18",
+              "title": "society",
+              "duration": "2:14:12",
+              "order": 1
+            },
+            {
+              "videoId": "dc00867e5bd34b5d9baa5e96536d0c07",
+              "title": "Caste System",
+              "duration": "2:00:22",
+              "order": 2
+            },
+            {
+              "videoId": "6808f367ae5a411e9b6b712525df6b08",
+              "title": "Life cycle of Joint Family",
+              "duration": "1:55:34",
+              "order": 3
+            },
+            {
+              "videoId": "e69b6a53f82c482c85407c85a03e9e0f",
+              "title": "Marrige",
+              "duration": "1:41:21",
+              "order": 4
+            },
+            {
+              "videoId": "21d9a34c2d0a4f2ca32e0067fe02cbbc",
+              "title": "Caste System",
+              "duration": "2:11:11",
+              "order": 5
             }
           ]
         }
@@ -3742,6 +3809,24 @@
               "title": "Arguments",
               "duration": "2:42:57",
               "order": 17
+            },
+            {
+              "videoId": "ab8d7d3da0d64e6d88dbf482b052b945",
+              "title": "Attitude",
+              "duration": "2:23:49",
+              "order": 18
+            },
+            {
+              "videoId": "33d80eb3d93d4ba7b2e768bb5c7e0b90",
+              "title": "Attitude Formation",
+              "duration": "2:28:00",
+              "order": 19
+            },
+            {
+              "videoId": "89eccd3cadc145828e287ebd7a16b3da",
+              "title": "Social identification",
+              "duration": "1:38:44",
+              "order": 20
             }
           ]
         },
@@ -3815,6 +3900,55 @@
               "title": "Genome Sequencing (Biotechnology)",
               "duration": "1:19:00",
               "order": 11
+            },
+            {
+              "videoId": "6ac74d936e234faaa291ffd10c484be8",
+              "title": "Nuclear Technology",
+              "duration": "2:19:04",
+              "order": 12
+            },
+            {
+              "videoId": "524457a7b1f24b54bfa33e50b8923536",
+              "title": "viral disease",
+              "duration": "2:27:58",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "subjectId": "society",
+          "displayName": "Indian Society",
+          "icon": "fas fa-people-group",
+          "videos": [
+            {
+              "videoId": "e497814f6c3a421e9a741cb62e2e2a18",
+              "title": "society",
+              "duration": "2:14:12",
+              "order": 1
+            },
+            {
+              "videoId": "dc00867e5bd34b5d9baa5e96536d0c07",
+              "title": "Caste System",
+              "duration": "2:00:22",
+              "order": 2
+            },
+            {
+              "videoId": "6808f367ae5a411e9b6b712525df6b08",
+              "title": "Life cycle of Joint Family",
+              "duration": "1:55:34",
+              "order": 3
+            },
+            {
+              "videoId": "e69b6a53f82c482c85407c85a03e9e0f",
+              "title": "Marrige",
+              "duration": "1:41:21",
+              "order": 4
+            },
+            {
+              "videoId": "21d9a34c2d0a4f2ca32e0067fe02cbbc",
+              "title": "Caste System",
+              "duration": "2:11:11",
+              "order": 5
             }
           ]
         }
@@ -4644,6 +4778,30 @@
               "title": "Power(Part-4)",
               "duration": "1:56:32",
               "order": 89
+            },
+            {
+              "videoId": "2ce43c311bff47eea6e35a4802c97728",
+              "title": "(Gandhi-1)",
+              "duration": "1:24:59",
+              "order": 90
+            },
+            {
+              "videoId": "7cd25ed82b8c4b30b6a73e27ed6788cc",
+              "title": "(Gandhi-2)",
+              "duration": "1:54:13",
+              "order": 91
+            },
+            {
+              "videoId": "abdca221d3f445d8a788551f0f4f750b",
+              "title": "Ambedkar",
+              "duration": "1:47:19",
+              "order": 92
+            },
+            {
+              "videoId": "935fe557a9c44f9f838f77196820ad69",
+              "title": "Mn Roy & Nationalism",
+              "duration": "1:54:40",
+              "order": 93
             }
           ]
         }
